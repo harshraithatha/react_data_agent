@@ -1,0 +1,21 @@
+order_id,region,category,product_name,units_sold,unit_price,revenue
+1,North,Electronics,Headphones,12,80,960
+2,West,Electronics,Keyboard,18,55,990
+3,South,Home,Blender,10,120,1200
+4,East,Fashion,Sneakers,14,95,1330
+5,North,Electronics,Monitor,7,210,1470
+6,West,Home,Vacuum Cleaner,6,180,1080
+7,South,Fashion,Jacket,11,85,935
+8,East,Electronics,Smartwatch,9,160,1440
+9,North,Home,Air Fryer,8,150,1200
+10,West,Fashion,Backpack,20,45,900
+11,South,Electronics,Tablet,5,320,1600
+12,East,Home,Coffee Maker,13,70,910
+13,North,Fashion,Running Shoes,16,88,1408
+14,West,Electronics,Speaker,15,110,1650
+15,South,Home,Microwave,7,190,1330
+16,East,Fashion,Hoodie,17,60,1020
+17,North,Electronics,Laptop Stand,22,35,770
+18,West,Home,Desk Lamp,25,28,700
+19,South,Fashion,Jeans,19,52,988
+20,East,Electronics,Webcam,21,65,1365
